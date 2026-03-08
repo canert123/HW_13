@@ -1,0 +1,16 @@
+   77  git push
+   78  git checkout -b develop
+   79  touch develop_test.txt
+   80  git add .
+   81  git commit -m "added develop_test"
+   82  nano develop_test.txt
+   83  cat develop_test.txt
+   84  git status
+   85  git add .
+   86  git commit -m "updated develop_test"
+   87  git push -u origin develop
+   88  git branch
+   89  git checkout main
+   90  git merge develop
+   91  git log
+   92  git push
